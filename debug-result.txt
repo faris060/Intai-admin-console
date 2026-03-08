@@ -1,0 +1,12 @@
+--- CAMERAS ---
+ID: c9a07d4b-09c7-41f1-b607-6335b6c4df7a, Name: Camera 1 - Main Entrance
+ID: 629eed84-bdd0-47b9-82ca-385e6aefd430, Name: Camera 2 - Lab Area
+ID: c9e5c336-7b5b-49e9-821b-e752be7c82c6, Name: cam1
+ID: 7ff863c0-4ac4-4247-b1e9-9d852ad401f3, Name: cam2
+
+--- RECENT LOGS (Top 5) ---
+CamID: c9e5c336-7b5b-49e9-821b-e752be7c82c6, CamName: cam1, Time: Sun Feb 08 2026 03:16:50 GMT+0800 (Singapore Standard Time)
+CamID: c9e5c336-7b5b-49e9-821b-e752be7c82c6, CamName: cam1, Time: Sun Feb 08 2026 03:16:49 GMT+0800 (Singapore Standard Time)
+CamID: c9e5c336-7b5b-49e9-821b-e752be7c82c6, CamName: cam1, Time: Sun Feb 08 2026 03:16:48 GMT+0800 (Singapore Standard Time)
+CamID: 7ff863c0-4ac4-4247-b1e9-9d852ad401f3, CamName: cam2, Time: Sun Feb 08 2026 03:16:47 GMT+0800 (Singapore Standard Time)
+CamID: 7ff863c0-4ac4-4247-b1e9-9d852ad401f3, CamName: cam2, Time: Sun Feb 08 2026 03:16:46 GMT+0800 (Singapore Standard Time)

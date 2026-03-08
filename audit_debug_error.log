@@ -1,0 +1,6 @@
+2026-02-07T21:19:17.850Z - ERROR: AggregateError
+Params: {"userId":"56628c68-16bb-498a-87ef-435549d51106","action":"logout","username":"admin"}
+
+2026-02-09T03:52:22.654Z - ERROR: AggregateError
+Params: {"userId":"56628c68-16bb-498a-87ef-435549d51106","action":"logout","username":"admin"}
+

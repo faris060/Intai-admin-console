@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": "8084051c-29ea-45da-b6eb-896526ea487c",
+      "full_name": "faris",
+      "primary_photo": null,
+      "latest_photo": "/faces/20260208_040842_c6ec0ae3d44a4032b08fefcd44953ee0.jpg",
+      "log_photo": "/faces/20260208_040842_c6ec0ae3d44a4032b08fefcd44953ee0.jpg"
+    }
+  ],
+  "sample_face_image": {
+    "id": "d935907e-963a-451b-a4b0-ac0a9746ae46",
+    "person_id": "4aaa5279-4772-4629-9f5c-4ee9cfbb30c9",
+    "image_data": null,
+    "file_path": "C:\\Users\\User\\Documents\\Intai_Full\\INTAi-electron-app\\saved_faces\\20260208_035507_c43984b5753642c1b8e6c77b56b8a924.jpg",
+    "thumbnail": null,
+    "web_path": "/faces/20260208_035507_c43984b5753642c1b8e6c77b56b8a924.jpg",
+    "web_thumbnail_path": "/faces/20260208_035507_c43984b5753642c1b8e6c77b56b8a924_thumb.jpg",
+    "image_hash": "139bdee8d2d0875ed089db0c95eee420b26a7ee206fc358dfd943c111cb849e9",
+    "mime_type": "image/jpeg",
+    "image_quality_score": "0.88",
+    "face_bbox": [
+      2016,
+      507,
+      344,
+      528
+    ],
+    "landmarks": [
+      [
+        138.74513244628906,
+        137.55386352539062
+      ],
+      [
+        186.60110473632812,
+        132.25009155273438
+      ],
+      [
+        195.66676330566406,
+        174.9952850341797
+      ],
+      [
+        154.3450469970703,
+        222.0056915283203
+      ],
+      [
+        188.171630859375,
+        217.6419677734375
+      ]
+    ],
+    "head_pose": null,
+    "is_primary": false,
+    "detection_source": "live_feed",
+    "camera_id": "7ff863c0-4ac4-4247-b1e9-9d852ad401f3",
+    "captured_at": "2026-02-07T19:55:07.186Z",
+    "created_at": "2026-02-07T19:55:07.295Z",
+    "track_id": null,
+    "face_number": null
+  }
+}

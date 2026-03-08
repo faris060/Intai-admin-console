@@ -1,0 +1,5 @@
+--- CAMERA USAGE ---
+ID: c9e5c336-7b5b-49e9-821b-e752be7c82c6, Name: "cam1", Logs: 57
+ID: 7ff863c0-4ac4-4247-b1e9-9d852ad401f3, Name: "cam2", Logs: 28
+ID: 629eed84-bdd0-47b9-82ca-385e6aefd430, Name: "Camera 2 - Lab Area", Logs: 0
+ID: c9a07d4b-09c7-41f1-b607-6335b6c4df7a, Name: "Camera 1 - Main Entrance", Logs: 0
